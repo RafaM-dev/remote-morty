@@ -23,7 +23,7 @@ export default defineConfig({
     cssCodeSplit: false,
   },
   preview: {
-    port: 5001,
+    port: 5174,
     strictPort: true,
     cors: true,
   },
